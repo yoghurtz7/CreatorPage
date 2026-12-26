@@ -8,6 +8,12 @@ APIs, no external backend.
 Fork it, replace the placeholder content with your own in **one file**
 (`src/config/creator.config.ts`), and deploy.
 
+> **The default content is fictional.** "Jordan Reyes" is a made-up creator,
+> the avatar and video thumbnails are free [picsum.photos](https://picsum.photos)
+> placeholders, and every link points to a `.example` / placeholder address.
+> Nothing in the repo is real personal data, and none of it should be — that
+> keeps the template safe to fork. Replace it all before publishing your own.
+
 ## What's included
 
 - Sticky, accessible navigation with a mobile menu
@@ -20,6 +26,30 @@ Fork it, replace the placeholder content with your own in **one file**
 - Fully responsive, fast, dark-by-default design
 - Basic SEO metadata (Open Graph / Twitter cards, canonical, robots)
 - One-file customization (see below)
+
+## Preview
+
+Shown with the fictional default content. The desktop capture is the full
+page top-to-bottom; the mobile one is the same site on a phone.
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Desktop</th>
+      <th align="center">Mobile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="50%">
+        <img src="assets/desktop.png" alt="CreatorPage on desktop" width="100%" />
+      </td>
+      <td align="center" width="22%">
+        <img src="assets/mobile.png" alt="CreatorPage on mobile" width="100%" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Tech stack
 
@@ -50,8 +80,9 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The site shows
-placeholder creator data ("Jordan Reyes") until you make it yours.
+Open [http://localhost:3000](http://localhost:3000). The site ships with the
+fictional example content ("Jordan Reyes") so it looks finished out of the box.
+Edit `src/config/creator.config.ts` to make it yours.
 
 ## Making it yours
 
@@ -160,18 +191,6 @@ step-by-step. It works out of the box on:
 You can restyle or restructure freely. Components are small and isolated,
 so you can add a section (e.g. a "Podcasts" block) by creating
 `src/components/Podcasts.tsx` and adding it to `src/app/page.tsx`.
-
-## Screenshots
-
-> Add screenshots of the default theme (desktop + mobile) here. A good
-> pair to include: the hero, and the videos grid on a phone. Place them in
-> `assets/` and link them like:
-
-```md
-| Desktop | Mobile |
-| ------- | ------ |
-| ![](assets/desktop.png) | ![](assets/mobile.png) |
-```
 
 ## License
 

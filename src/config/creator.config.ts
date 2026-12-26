@@ -133,24 +133,31 @@ export const creator: CreatorConfig = {
     { label: "Instagram", url: "https://instagram.com/jordanbuilds", icon: "instagram" },
     { label: "X", url: "https://x.com/jordanbuilds", icon: "x" },
   ],
+  // Example videos — replace `id` with your real YouTube video IDs (the part
+  // after `watch?v=`) and `thumbnail` with your own thumbnail URL if you
+  // like. The IDs below are placeholders and the thumbnails are free
+  // picsum.photos images, so nothing here is real content.
   videos: [
     {
-      id: "dQw4w9WgXcQ",
+      id: "abcdefghijklmnop",
       title: "My complete desk setup in 2026 — what I kept and what I cut",
       publishedAt: "Dec 14, 2026",
       duration: "14:32",
+      thumbnail: "https://picsum.photos/seed/creatorpage-v1/1280/720",
     },
     {
-      id: "dQw4w9WgXcQ",
+      id: "abcdefghijklmnop",
       title: "The 5 accessories that actually improve focus",
       publishedAt: "Dec 07, 2026",
       duration: "11:08",
+      thumbnail: "https://picsum.photos/seed/creatorpage-v2/1280/720",
     },
     {
-      id: "dQw4w9WgXcQ",
+      id: "abcdefghijklmnop",
       title: "Rebuilding my audio corner so it fits in 40cm",
       publishedAt: "Nov 30, 2026",
       duration: "16:41",
+      thumbnail: "https://picsum.photos/seed/creatorpage-v3/1280/720",
     },
   ],
   colors: {
