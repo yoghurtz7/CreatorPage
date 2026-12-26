@@ -2,6 +2,15 @@
   "name": "creatorpage",
   "version": "0.1.0",
   "private": true,
+  "description": "An open-source, customizable website template for YouTubers and content creators.",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "creator",
+    "template",
+    "nextjs",
+    "portfolio"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",

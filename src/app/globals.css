@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/*
+ * Brand colors are injected as CSS variables on <html> from
+ * `creator.colors` in src/config/creator.config.ts (see layout.tsx).
+ * Changing the colors in that one file re-themes the whole site.
+ * These names are prefixed with `cp-` so they never collide.
+ */
+:root {
+  color-scheme: dark;
+  --cp-bg: #0a0a0f;
+  --cp-surface: #14141d;
+  --cp-surface-alt: #1d1d2a;
+  --cp-text: #f4f4f7;
+  --cp-muted: #9aa2b4;
+  --cp-accent: #a855f7;
+  --cp-accent-2: #4f46e5;
+  --cp-accent-on: #ffffff;
+  --cp-border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cp-bg);
+  color: var(--cp-text);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--cp-accent) 40%, transparent);
+}
+
+/* Diagonal accent gradient used by the primary button and text highlights. */
+.cp-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--cp-accent),
+    var(--cp-accent-2)
+  );
+}
+
+.cp-text-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--cp-accent),
+    var(--cp-accent-2)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & customization guide
+    url: https://github.com/creatorpage/CreatorPage#making-it-yours
+    about: How to customize the site, its colors, videos and socials.
