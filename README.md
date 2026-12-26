@@ -39,8 +39,8 @@ backend.
 You'll need [Node.js](https://nodejs.org) 18.18 or later.
 
 ```bash
-# 1. Get the code (clone or download your fork)
-git clone https://github.com/<you>/CreatorPage
+# 1. Get the code (fork or clone your copy)
+git clone https://github.com/your-username/CreatorPage
 cd CreatorPage
 
 # 2. Install dependencies
